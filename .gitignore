@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Generated training corpus & model checkpoints
+data/code.txt
+checkpoints/
+*.pt
